@@ -1,0 +1,58 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Navbar Component > Navbar renders and matches snapshot 1`] = `
+<div>
+  <nav>
+    <div
+      class="bg-cyan-800 text-xl font-bold flex p-2.5 justify-between "
+    >
+      <a
+        aria-current="page"
+        class="active"
+        data-discover="true"
+        href="/"
+      >
+        Fake
+        <span>
+          Store
+        </span>
+      </a>
+      <ul
+        class="text-white flex flex-row gap-2"
+      >
+        <li>
+          <a
+            aria-current="page"
+            class="active"
+            data-discover="true"
+            href="/"
+          >
+            Home
+          </a>
+        </li>
+        <li>
+          <a
+            class=""
+            data-discover="true"
+            href="/shop"
+          >
+            Shop
+          </a>
+        </li>
+        <li>
+          <a
+            class=""
+            data-discover="true"
+            href="/cart"
+          >
+            Cart 
+            <span>
+              12
+            </span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</div>
+`;

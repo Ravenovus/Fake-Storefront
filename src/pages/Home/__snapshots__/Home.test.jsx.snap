@@ -1,0 +1,45 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Home page > Homepage renders and matches snapshot 1`] = `
+<div>
+  <div>
+    <header>
+      <h1>
+        Fake
+        <span>
+          Store
+        </span>
+      </h1>
+      <p>
+        The best store to buy nothing in.
+      </p>
+      <p>
+        Browse clothing, jewellry and electronics, fill your cart, and do nothing with it because its all for practice!
+      </p>
+      <a
+        class="Button"
+        data-discover="true"
+        href="/shop"
+      >
+        Go to Shop
+      </a>
+    </header>
+    <section>
+      <h2>
+        Why shop?
+      </h2>
+      <ul>
+        <li>
+          Free shipping because theres nothing to ship
+        </li>
+        <li>
+          Entirely free service
+        </li>
+        <li>
+          Personalized customer support provided by yourself via browser devtools.
+        </li>
+      </ul>
+    </section>
+  </div>
+</div>
+`;
