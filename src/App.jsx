@@ -19,14 +19,22 @@ const App = () => {
     }
   };
 
+  const updateQuantity = (id, quantity) => {
+    setCart(cart.map((item)=> item.id===id ? {
+      ...item,quantity:quantity} : item)
+    );
+  };
 
+  const removeFromCart = (id) =>{
+    setCart(cart.filter((item) => item.id !== id))
+  };
 
   return (
     <>
     <div>
       <Navbar cartCount={cartCount}></Navbar>
       <main>
-        <Outlet context={{cart, addToCart, /*updateQuantity, removeFromCart*/}}/>
+        <Outlet context={{cart, addToCart, updateQuantity, removeFromCart}}/>
       </main>
         <footer>
           <p>
