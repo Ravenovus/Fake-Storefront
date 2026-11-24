@@ -3,15 +3,30 @@ import { Navbar } from './components/Navbar/Navbar';
 import { Outlet } from 'react-router';
 
 const App = () => {
+  const [cart, setCart] = useState([]);
+  const cartCount = cart.reduce((total,item)=>total+item.quantity,0);
+  const addToCart= (product,quantity) =>{
+    const alreadyInCart = cart.some((item)=>item.id === product.id);
 
-  const cartCount = 0;
+    if(alreadyInCart){
+      setCart(
+        cart.map((item)=>
+        item.id === product.id ? {...item, quantity:item.quantity + quantity} : item,
+      ),
+      );
+    } else {
+      setCart([...cart, {...product, quantity}]);
+    }
+  };
+
+
 
   return (
     <>
     <div>
       <Navbar cartCount={cartCount}></Navbar>
       <main>
-        <Outlet />
+        <Outlet context={{cart, addToCart, /*updateQuantity, removeFromCart*/}}/>
       </main>
         <footer>
           <p>

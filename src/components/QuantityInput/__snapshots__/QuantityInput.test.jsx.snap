@@ -11,6 +11,7 @@ exports[`QuantityInput component > QuantityInput renders 1`] = `
     </button>
     <input
       aria-label="Count"
+      class="[appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
       min="1"
       type="number"
       value="1"
