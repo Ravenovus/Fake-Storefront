@@ -1,16 +1,20 @@
-# React + Vite
+# Fake Storefront
+A fake storefront built in React.\
+Created as part of The Odin Project full stack developer curriculum.\
+No AI was used in its production.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Vercel Deployed Link:
+TBA
 
-Currently, two official plugins are available:
+## Features:
+Connected to the FakeStore API, pulls data on a list of products and uses\
+it to create a fully functioning storefront. Uses React Router to use multiple\
+pages without reload and TailwindCSS for its styling.\
+Includes a Homepage, Store page, Cart Page. Calculates the cost of all\
+items added to the card, as well as the ability to modify the cart.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technology Used:
+- React JSX
+- TailwindCSS
+- Vite
+- FakestoreAPI
