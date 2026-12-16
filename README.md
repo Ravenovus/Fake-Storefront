@@ -4,7 +4,7 @@ Created as part of The Odin Project full stack developer curriculum.\
 No AI was used in its production.
 
 ## Vercel Deployed Link:
-TBA
+https://fakestore-ravenovus.vercel.app/
 
 ## Features:
 Connected to the FakeStore API, pulls data on a list of products and uses\
