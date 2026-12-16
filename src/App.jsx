@@ -31,15 +31,15 @@ const App = () => {
 
   return (
     <>
-    <div>
+    <div class="h-screen">
       <Navbar cartCount={cartCount}></Navbar>
-      <main>
+      <main class="pb-10 bg-olive-100 min-h-[90%]">
         <Outlet context={{cart, addToCart, updateQuantity, removeFromCart}}/>
       </main>
-        <footer>
+        <footer class="fixed bottom-0 pl-[38%] bg-cyan-800 text-base font-medium flex p-1 w-full text-white text-center">
           <p>
             Product data from{" "}
-            <a href="https://fakestoreapi.com/">FakeStore API</a>. Built by
+            <a href="https://fakestoreapi.com/" class="text-green-300 font-semibold">FakeStore API</a>. Built by
             Ravenovus
           </p>
       </footer>
