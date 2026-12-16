@@ -19,7 +19,7 @@ export const Shop = () =>{
                 </div>
             ) : (
                 <div>
-                    <ul class="grid grid-cols-5 gap-5 m-0 px-15 list-none">
+                    <ul class="grid grid-cols-2 md:grid-cols-5 gap-5 m-0 px-15 list-none">
                         {products.map((product)=>(
                             <li class="flex" key={product.id}>
                                 <ProductCard product={product} onAddToCart={addToCart}/>
