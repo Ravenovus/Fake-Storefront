@@ -7,8 +7,8 @@ export const Shop = () =>{
     const {addToCart} = useOutletContext();
 
     return(
-        <section class="flex flex-col items-center">
-            <h1>Shop</h1>
+        <section class="flex flex-col items-center gap-5">
+            <h1 class="text-6xl font-bold text-olive-300 drop-shadow-[0_1.2px_2px_rgba(1,1,1,1)]">Store</h1>
             { loading ? (
                 <div>
                     <p>Loading Shop...</p>
@@ -19,9 +19,9 @@ export const Shop = () =>{
                 </div>
             ) : (
                 <div>
-                    <ul class="grid grid-cols-5 gap-2.5 place-items-center place-content-center">
+                    <ul class="grid grid-cols-5 gap-5 m-0 px-15 list-none">
                         {products.map((product)=>(
-                            <li key={product.id}>
+                            <li class="flex" key={product.id}>
                                 <ProductCard product={product} onAddToCart={addToCart}/>
                             </li>
                         ))}
